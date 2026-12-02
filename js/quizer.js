@@ -1717,6 +1717,21 @@ let en_2000_gr = [
 			pack : EN_2000_GR_PACK_1,
 			group : "Slipknot",
 			song : 'Before I Forget (2005)'
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Good Charlotte",
+			song : 'Lifestyles of the Rich and Famous (2002)'
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Good Charlotte",
+			song : 'The Anthem (2003)'
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Good Charlotte",
+			song : "Dance Floor Anthem (I Don't Want to Be in Love) (2007)"
 		}
 ];
 
