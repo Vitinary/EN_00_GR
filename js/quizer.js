@@ -1489,22 +1489,26 @@ let en_2000_gr = [
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Static-X",
-			song : 'New Pain (2003)'
+			song : 'New Pain (2003)',
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Static-X",
-			song : 'Skinnyman (2005)'
+			song : 'Skinnyman (2005)',
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Static-X",
-			song : 'The Only (2003)'
+			song : 'The Only (2003)',
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Slipknot",
-			song : 'Wait and Bleed (2001)'
+			song : 'Wait and Bleed (1999)',
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
@@ -1514,7 +1518,8 @@ let en_2000_gr = [
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Slipknot",
-			song : 'Left Behind (2000)'
+			song : 'Left Behind (2000)',
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
@@ -1702,6 +1707,16 @@ let en_2000_gr = [
 			pack : EN_2000_GR_PACK_1,
 			group : "KoRn",
 			song : 'Word Up! (2004)'
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Slipknot",
+			song : 'Duality (2004)'
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Slipknot",
+			song : 'Before I Forget (2005)'
 		}
 ];
 
