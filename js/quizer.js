@@ -1545,7 +1545,8 @@ let en_2000_gr = [
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "POD",
-			song : "Find My Way (2003)"
+			song : "Find My Way (2003)",
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
