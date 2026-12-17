@@ -1688,12 +1688,12 @@ let en_2000_gr = [
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Creed",
-			song : '"With Arms Wide Open (2000)'
+			song : 'With Arms Wide Open (2000)'
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Creed",
-			song : 'My Sacrifice" (2000)'
+			song : 'My Sacrifice (2000)'
 		},
 		{
 			pack : EN_2000_GR_PACK_6,
