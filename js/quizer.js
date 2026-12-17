@@ -1485,7 +1485,8 @@ let en_2000_gr = [
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Rise Against",
-			song : 'Under The Knife (2006)'
+			song : 'Under The Knife (2006)',
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
@@ -1764,6 +1765,11 @@ let en_2000_gr = [
 			pack : EN_2000_GR_PACK_6,
 			group : 'Whizzkids',
 			song : "Rumours (digi, digi) (ft Inusa Dawuda) (2009)"
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Rise Against",
+			song : 'Prayer Of The Refugee (2006)'
 		}
 ];
 
