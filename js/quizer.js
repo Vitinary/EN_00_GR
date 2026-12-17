@@ -1474,7 +1474,8 @@ let en_2000_gr = [
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Audioslave",
-			song : 'Revelations (2006)'
+			song : 'Revelations (2006)',
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
@@ -1732,6 +1733,11 @@ let en_2000_gr = [
 			pack : EN_2000_GR_PACK_1,
 			group : "Good Charlotte",
 			song : "Dance Floor Anthem (I Don't Want to Be in Love) (2007)"
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Audioslave",
+			song : 'Be Yourself (2005)'
 		}
 ];
 
