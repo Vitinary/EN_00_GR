@@ -1759,6 +1759,11 @@ let en_2000_gr = [
 			pack : EN_2000_GR_PACK_1,
 			group : "Simple Plan",
 			song : "Perfect (2002)"
+		},
+		{
+			pack : EN_2000_GR_PACK_6,
+			group : 'Whizzkids',
+			song : "Rumours (digi, digi) (ft Inusa Dawuda) (2009)"
 		}
 ];
 
