@@ -1530,12 +1530,14 @@ let en_2000_gr = [
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Simple Plan",
-			song : 'Take My Hand (2008)'
+			song : 'Take My Hand (2008)',
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Simple Plan",
-			song : "When I'm Gone (2007)"
+			song : "When I'm Gone (2007)",
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
@@ -1747,6 +1749,11 @@ let en_2000_gr = [
 			group : "Within Temptation",
 			song : 'What You Have Done (2007)',
 			ignore : true
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Simple Plan",
+			song : "Welcome to My Life (2004)"
 		}
 ];
 
