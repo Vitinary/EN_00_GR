@@ -1673,12 +1673,14 @@ let en_2000_gr = [
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Within Temptation",
-			song : 'Ice Queen (2001)'
+			song : 'Ice Queen (2001)',
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Within Temptation",
-			song : 'Stand My Ground (2004)'
+			song : 'Stand My Ground (2004)',
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_1,
@@ -1739,6 +1741,12 @@ let en_2000_gr = [
 			pack : EN_2000_GR_PACK_1,
 			group : "Audioslave",
 			song : 'Be Yourself (2005)'
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Within Temptation",
+			song : 'What You Have Done (2007)',
+			ignore : true
 		}
 ];
 
