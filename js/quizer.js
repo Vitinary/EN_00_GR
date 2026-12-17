@@ -664,7 +664,8 @@ let en_2000_gr = [
 		{
 			pack : EN_2000_GR_PACK_1,
 			group : "Foo Fighters",
-			song : 'No Way Back (2005)'
+			song : 'No Way Back (2005)',
+			ignore : true
 		},
 		{
 			pack : EN_2000_GR_PACK_3,
@@ -1770,6 +1771,21 @@ let en_2000_gr = [
 			pack : EN_2000_GR_PACK_1,
 			group : "Rise Against",
 			song : 'Prayer Of The Refugee (2006)'
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Foo Fighters",
+			song : 'The Pretender (2007)'
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Foo Fighters",
+			song : 'Best Of You (2005)'
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Foo Fighters",
+			song : 'All My Life (2002)'
 		}
 ];
 
