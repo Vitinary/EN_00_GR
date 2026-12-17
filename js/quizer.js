@@ -1754,6 +1754,11 @@ let en_2000_gr = [
 			pack : EN_2000_GR_PACK_1,
 			group : "Simple Plan",
 			song : "Welcome to My Life (2004)"
+		},
+		{
+			pack : EN_2000_GR_PACK_1,
+			group : "Simple Plan",
+			song : "Perfect (2002)"
 		}
 ];
 
