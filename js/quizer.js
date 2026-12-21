@@ -1786,6 +1786,11 @@ let en_2000_gr = [
 			pack : EN_2000_GR_PACK_1,
 			group : "Foo Fighters",
 			song : 'All My Life (2002)'
+		},
+		{
+			pack : EN_2000_GR_PACK_6,
+			group : 'Nick Cave & the Bad Seeds',
+			song : "O Children (2004)"
 		}
 ];
 
